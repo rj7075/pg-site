@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UrbanNest PG Accommodations</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <h1>Radhe<span>Radhe</span> PG</h1>
+          </div>
+          <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#properties">Our Properties</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#food">Food</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content - Properties Listing -->
+    <div id="main-content">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <h1>Premium PG Accommodation</h1>
+          <p>
+            Comfortable, Safe & Affordable Living Spaces for Students &
+            Professionals
+          </p>
+          <a href="#properties" class="btn btn-secondary"
+            >View Our Properties</a
+          >
+        </div>
+      </section>
+
+      <!-- Our Properties Section -->
+      <section id="properties" style="background-color: #f8fafc">
+        <div class="container">
+          <div class="section-header">
+            <h2>Our PG Properties</h2>
+            <p>Explore our premium accommodations across the city</p>
+          </div>
+
+          <div class="properties-grid">
+            <!-- Property 1 -->
+            <div class="property-card">
+              <div class="property-image">
+                <img
+                  src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                  alt="UrbanNest Premium"
+                />
+                <div class="property-type">Unisex</div>
+              </div>
+              <div class="property-content">
+                <h3 class="property-title">UrbanNest Premium</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  123 Green Avenue, Bangalore
+                </div>
+                <p>
+                  Located just 200m from Tech Hub Metro Station with premium
+                  amenities for professionals.
+                </p>
+
+                <div class="property-features">
+                  <span class="feature-tag"
+                    ><i class="fas fa-bed"></i> Single/Double</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-bath"></i> Attached Bath</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-wifi"></i> High-speed WiFi</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-utensils"></i> Meals Included</span
+                  >
+                </div>
+
+                <div class="property-gallery">
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                      alt="Room"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1615529162924-f8605388463a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1615529162924-f8605388463a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                      alt="Common Area"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                      alt="Kitchen"
+                    />
+                  </div>
+                </div>
+
+                <a
+                  href="#pg-details"
+                  class="btn"
+                  style="width: 100%; text-align: center; margin-top: 1rem"
+                  onclick="showPGDetails(1)"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="property-card">
+              <div class="property-image">
+                <img
+                  src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                  alt="Campus Comfort"
+                />
+                <div class="property-type">Girls</div>
+              </div>
+              <div class="property-content">
+                <h3 class="property-title">Campus Comfort</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  456 College Road, Bangalore
+                </div>
+                <p>
+                  Exclusive girls PG near Bangalore University with 24/7
+                  security and modern facilities.
+                </p>
+
+                <div class="property-features">
+                  <span class="feature-tag"
+                    ><i class="fas fa-bed"></i> Single/Triple</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-bath"></i> Attached Bath</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-wifi"></i> High-speed WiFi</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-dumbbell"></i> Gym Access</span
+                  >
+                </div>
+
+                <div class="property-gallery">
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                      alt="Study Area"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1100&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1100&q=80"
+                      alt="Bedroom"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1130&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1130&q=80"
+                      alt="Common Space"
+                    />
+                  </div>
+                </div>
+
+                <a
+                  href="#pg-details"
+                  class="btn"
+                  style="width: 100%; text-align: center; margin-top: 1rem"
+                  onclick="showPGDetails(2)"
+                  >View Details</a
+                >
+              </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="property-card">
+              <div class="property-image">
+                <img
+                  src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                  alt="Tech Hub Residency"
+                />
+                <div class="property-type">Boys</div>
+              </div>
+              <div class="property-content">
+                <h3 class="property-title">Tech Hub Residency</h3>
+                <div class="property-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  789 Tech Park Road, Bangalore
+                </div>
+                <p>
+                  Premium boys PG near Infosys campus with AC rooms and
+                  high-speed internet.
+                </p>
+
+                <div class="property-features">
+                  <span class="feature-tag"
+                    ><i class="fas fa-bed"></i> Double/Triple</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-snowflake"></i> AC Rooms</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-wifi"></i> High-speed WiFi</span
+                  >
+                  <span class="feature-tag"
+                    ><i class="fas fa-tv"></i> LED TV</span
+                  >
+                </div>
+
+                <div class="property-gallery">
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1631889992041-8d7d8dffa9e3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1631889992041-8d7d8dffa9e3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                      alt="Modern Room"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1127&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1127&q=80"
+                      alt="Living Area"
+                    />
+                  </div>
+                  <div
+                    class="gallery-thumb"
+                    onclick="openModal('https://images.unsplash.com/photo-1556911220-e15b194be4a4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1556911220-e15b194be4a4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                      alt="Kitchen"
+                    />
+                  </div>
+                </div>
+
+                <a
+                  href="#pg-details"
+                  class="btn"
+                  style="width: 100%; text-align: center; margin-top: 1rem"
+                  onclick="showPGDetails(3)"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Basic Information -->
+      <section id="about">
+        <div class="container">
+          <div class="section-header">
+            <h2>About Our PGs</h2>
+            <p>Everything you need to know about our accommodations</p>
+          </div>
+
+          <div class="grid">
+            <div class="card info-card">
+              <i class="fas fa-home"></i>
+              <div>
+                <h3>Property Network</h3>
+                <p>8 premium locations across Bangalore</p>
+              </div>
+            </div>
+
+            <div class="card info-card">
+              <i class="fas fa-users"></i>
+              <div>
+                <h3>Accommodation Types</h3>
+                <p>Boys, Girls, Unisex & Family options</p>
+              </div>
+            </div>
+
+            <div class="card info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3>Strategic Locations</h3>
+                <p>Near IT parks, universities and metro stations</p>
+              </div>
+            </div>
+
+            <div class="card info-card">
+              <i class="fas fa-landmark"></i>
+              <div>
+                <h3>Nearby Landmarks</h3>
+                <p>All locations near essential services and transport</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Property Features -->
+      <section id="features" style="background-color: #f1f5f9">
+        <div class="container">
+          <div class="section-header">
+            <h2>Property Features</h2>
+            <p>Modern amenities across all our properties</p>
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <h3>Room Types</h3>
+              <ul class="features-grid">
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Single Occupancy
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Double Sharing
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Triple Sharing
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Family Units
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Attached Bathroom
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Furnishings</h3>
+              <ul class="features-grid">
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Comfortable Bed & Mattress
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Wardrobe & Storage
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Study Table & Chair
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Fan & AC Options
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> LED TV
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> High-speed Wi-Fi
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Facilities</h3>
+              <ul class="features-grid">
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> 24x7 Water & Electricity
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Power Backup
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> CCTV Surveillance
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Security Guards
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Digital Door Locks
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Laundry Service
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Daily Housekeeping
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-check-circle"></i> Common Kitchen
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food and Meal Details -->
+      <section id="food">
+        <div class="container">
+          <div class="section-header">
+            <h2>Food & Meal Plans</h2>
+            <p>Delicious and nutritious meals included</p>
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <h3>Meal Options</h3>
+              <ul class="features-grid">
+                <li class="feature-item">
+                  <i class="fas fa-utensils"></i> Vegetarian & Non-Vegetarian
+                  Options
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-clock"></i> 3 Meals Per Day (Breakfast,
+                  Lunch, Dinner)
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-leaf"></i> Freshly Prepared Daily
+                </li>
+                <li class="feature-item">
+                  <i class="fas fa-blender"></i> Self-Cooking Facility Available
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Sample Weekly Menu</h3>
+              <p>
+                <strong>Breakfast:</strong> Idli/Dosa/Poha/Sandwich + Tea/Coffee
+              </p>
+              <p>
+                <strong>Lunch:</strong> Roti, Rice, Dal, 2 Sabzi, Salad, Curd
+              </p>
+              <p>
+                <strong>Dinner:</strong> Roti, Rice, Sabzi, Dal, Salad, Dessert
+              </p>
+              <p>Non-Veg options available 3 days a week (Chicken/Fish/Egg)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing and Payment -->
+      <section id="pricing" style="background-color: #f1f5f9">
+        <div class="container">
+          <div class="section-header">
+            <h2>Pricing & Payment</h2>
+            <p>Transparent pricing with no hidden charges</p>
+          </div>
+
+          <div class="grid">
+            <div class="card pricing-card">
+              <h3>Single Occupancy</h3>
+              <div class="price">₹12,000 <span>per month</span></div>
+              <div class="inclusions">
+                <ul>
+                  <li>Attached Bathroom</li>
+                  <li>AC Room Option (+₹2,000)</li>
+                  <li>Meals Included</li>
+                  <li>Wi-Fi Included</li>
+                  <li>Electricity Included</li>
+                </ul>
+              </div>
+              <a href="#contact" class="btn">Book Now</a>
+            </div>
+
+            <div class="card pricing-card">
+              <h3>Double Sharing</h3>
+              <div class="price">₹9,000 <span>per month</span></div>
+              <div class="inclusions">
+                <ul>
+                  <li>Attached Bathroom</li>
+                  <li>AC Room Option (+₹1,500)</li>
+                  <li>Meals Included</li>
+                  <li>Wi-Fi Included</li>
+                  <li>Electricity Included</li>
+                </ul>
+              </div>
+              <a href="#contact" class="btn">Book Now</a>
+            </div>
+
+            <div class="card pricing-card">
+              <h3>Triple Sharing</h3>
+              <div class="price">₹7,500 <span>per month</span></div>
+              <div class="inclusions">
+                <ul>
+                  <li>Common Bathroom (2:1 ratio)</li>
+                  <li>Non-AC Rooms</li>
+                  <li>Meals Included</li>
+                  <li>Wi-Fi Included</li>
+                  <li>Electricity Included</li>
+                </ul>
+              </div>
+              <a href="#contact" class="btn">Book Now</a>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 2rem">
+            <h3>Payment Details</h3>
+            <p>
+              <strong>Security Deposit:</strong> ₹10,000 (refundable at exit)
+            </p>
+            <p><strong>Registration Fee:</strong> ₹2,000 (one-time)</p>
+            <p>
+              <strong>Payment Options:</strong> Cash, UPI, Bank Transfer,
+              Credit/Debit Card
+            </p>
+            <p>
+              <strong>Note:</strong> Prices include GST. No extra charges for
+              water, electricity or Wi-Fi.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery">
+        <div class="container">
+          <div class="section-header">
+            <h2>Gallery</h2>
+            <p>Take a virtual tour of our facilities</p>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Room"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1615529162924-f8605388463a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Common Area"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                alt="Kitchen"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1556911220-ef412aeaedc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Bathroom"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Building Exterior"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                alt="Study Area"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking and Contact -->
+      <section id="contact" style="background-color: #f1f5f9">
+        <div class="container">
+          <div class="section-header">
+            <h2>Contact & Booking</h2>
+            <p>Get in touch or book your stay today</p>
+          </div>
+
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="card">
+                <h3>Contact Information</h3>
+                <div class="contact-item">
+                  <i class="fas fa-phone"></i>
+                  <div>
+                    <h4>Phone</h4>
+                    <p>+91 98765 43210</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fab fa-whatsapp"></i>
+                  <div>
+                    <h4>WhatsApp</h4>
+                    <p>+91 98765 43210</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h4>Email</h4>
+                    <p>info@urbannestpg.com</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h4>Address</h4>
+                    <p>123 Green Avenue, Tech Park Road, Bangalore - 560001</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Visit Us</h3>
+                <p>
+                  We welcome visits from 10:00 AM to 7:00 PM every day. Please
+                  call in advance to schedule a tour.
+                </p>
+                <a
+                  href="tel:+919876543210"
+                  class="btn"
+                  style="margin-top: 1rem"
+                >
+                  <i class="fas fa-phone"></i> Call to Schedule Visit
+                </a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Book a Visit or Inquiry</h3>
+              <form id="bookingForm">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="interest">Interested In</label>
+                  <select id="interest" class="form-control" required>
+                    <option value="">Select Room Type</option>
+                    <option value="single">Single Occupancy</option>
+                    <option value="double">Double Sharing</option>
+                    <option value="triple">Triple Sharing</option>
+                    <option value="other">Other Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    class="form-control"
+                    rows="4"
+                    placeholder="Any specific requirements or questions..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-secondary">
+                  Submit Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+
+      <section id="reviews">
+        <div class="container">
+          <div class="section-header">
+            <h2>Reviews & Testimonials</h2>
+            <p>What our residents say about us</p>
+          </div>
+
+          <div class="carousel-container">
+            <div class="carousel-track">
+              <div class="testimonial">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p>
+                  "I've been staying at UrbanNest for 8 months now and it's been
+                  a wonderful experience. The staff is helpful, food is
+                  delicious, and the facilities are well-maintained. The
+                  community events make it feel like home!"
+                </p>
+                <div class="client">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/32.jpg"
+                    alt="Priya Sharma"
+                  />
+                  <div class="client-info">
+                    <h4>Priya Sharma</h4>
+                    <p>Resident since 2022</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>
+                  "As a working professional, I appreciate the reliable Wi-Fi
+                  and peaceful environment. The location is perfect with metro
+                  station just 5 minutes away. The rooftop garden is my favorite
+                  spot to unwind!"
+                </p>
+                <div class="client">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/54.jpg"
+                    alt="Rahul Verma"
+                  />
+                  <div class="client-info">
+                    <h4>Rahul Verma</h4>
+                    <p>Resident since 2023</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p>
+                  "Moving to UrbanNest was the best decision I made this year.
+                  The apartments are modern, spacious, and have amazing natural
+                  light. Maintenance requests are handled within hours -
+                  incredible service!"
+                </p>
+                <div class="client">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/67.jpg"
+                    alt="Anjali Patel"
+                  />
+                  <div class="client-info">
+                    <h4>Anjali Patel</h4>
+                    <p>Resident since 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-btn prev">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <div class="carousel-nav">
+              <div class="nav-dot active"></div>
+              <div class="nav-dot"></div>
+              <div class="nav-dot"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section id="reviews">
+        <div class="container">
+          <div class="section-header">
+            <h2>Reviews & Testimonials</h2>
+            <p>What our residents say about us</p>
+          </div>
+
+          <div class="grid">
+            <div class="testimonial">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "I've been staying at UrbanNest for 8 months now and it's been a
+                wonderful experience. The staff is helpful, food is delicious,
+                and the facilities are well-maintained."
+              </p>
+              <div class="client">
+                <img
+                  src="https://randomuser.me/api/portraits/women/32.jpg"
+                  alt="Priya Sharma"
+                />
+                <div>
+                  <h4>Priya Sharma</h4>
+                  <p>Resident since 2022</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <p>
+                "As a working professional, I appreciate the reliable Wi-Fi and
+                peaceful environment. The location is perfect with metro station
+                just 5 minutes away. Highly recommended!"
+              </p>
+              <div class="client">
+                <img
+                  src="https://randomuser.me/api/portraits/men/54.jpg"
+                  alt="Rahul Verma"
+                />
+                <div>
+                  <h4>Rahul Verma</h4>
+                  <p>Resident since 2023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Rules and Policies -->
+      <section id="rules" style="background-color: #f1f5f9">
+        <div class="container">
+          <div class="section-header">
+            <h2>Rules & Policies</h2>
+            <p>Guidelines for a harmonious living environment</p>
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <h3>General Rules</h3>
+              <ul class="rules-list">
+                <li>Entry/Exit timings: 6:00 AM to 11:00 PM</li>
+                <li>
+                  Visitors allowed only in common areas during 10:00 AM to 8:00
+                  PM
+                </li>
+                <li>Strictly no alcohol or smoking on premises</li>
+                <li>Respect quiet hours from 11:00 PM to 6:00 AM</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Cancellation Policy</h3>
+              <ul class="rules-list">
+                <li>1 month notice period required before vacating</li>
+                <li>Security deposit refunded after property inspection</li>
+                <li>No refund for early departure after notice period</li>
+                <li>Registration fee is non-refundable</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Other Policies</h3>
+              <ul class="rules-list">
+                <li>Monthly rent payment due by 5th of each month</li>
+                <li>Late payment fee of ₹100/day after due date</li>
+                <li>
+                  Damage to property will be charged from security deposit
+                </li>
+                <li>Guests must follow all PG rules during stay</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rest of the main page content would go here... -->
+    </div>
+
+    <!-- PG Details Page (Initially Hidden) -->
+    <div id="pg-details" style="display: none">
+      <div class="details-container">
+        <a href="javascript:void(0)" class="btn btn-back" onclick="goBack()">
+          <i class="fas fa-arrow-left"></i> Back to Properties
+        </a>
+
+        <!-- Property Hero Section -->
+        <div class="property-hero">
+          <img id="detail-main-img" src="" alt="PG Property" />
+          <div class="property-overview">
+            <h1 id="detail-title">UrbanNest Premium</h1>
+            <div class="location">
+              <i class="fas fa-map-marker-alt"></i>
+              <span id="detail-location">123 Green Avenue, Bangalore</span>
+            </div>
+            <div class="property-highlights">
+              <div class="highlight">
+                <i class="fas fa-users"></i>
+                <span id="detail-type">Unisex</span>
+              </div>
+              <div class="highlight">
+                <i class="fas fa-bed"></i>
+                <span id="detail-rooms">Single, Double, Triple</span>
+              </div>
+              <div class="highlight">
+                <i class="fas fa-star"></i>
+                <span>4.8 (124 Reviews)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property Details Sections -->
+        <div class="detail-section">
+          <h2>About This Property</h2>
+          <div class="detail-grid">
+            <div class="detail-card">
+              <h3>Description</h3>
+              <p id="detail-description">
+                Located in the heart of Bangalore, UrbanNest Premium offers
+                modern accommodation with premium amenities for students and
+                professionals. Just 200m from Tech Hub Metro Station, this
+                property provides easy access to major IT parks and educational
+                institutions.
+              </p>
+            </div>
+            <div class="detail-card">
+              <h3>Key Features</h3>
+              <div class="amenities-grid">
+                <div class="amenity-item">
+                  <i class="fas fa-wifi"></i>
+                  <span>High-speed WiFi</span>
+                </div>
+                <div class="amenity-item">
+                  <i class="fas fa-utensils"></i>
+                  <span>Meals Included</span>
+                </div>
+                <div class="amenity-item">
+                  <i class="fas fa-tv"></i>
+                  <span>LED TV in Rooms</span>
+                </div>
+                <div class="amenity-item">
+                  <i class="fas fa-snowflake"></i>
+                  <span>AC Rooms Available</span>
+                </div>
+                <div class="amenity-item">
+                  <i class="fas fa-lock"></i>
+                  <span>Digital Door Locks</span>
+                </div>
+                <div class="amenity-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <span>24/7 Security</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Room Types & Pricing</h2>
+          <div class="room-types">
+            <div class="room-card">
+              <h3>Single Occupancy</h3>
+              <div class="room-price">₹12,000 <span>per month</span></div>
+              <ul class="rules-list">
+                <li>Attached bathroom</li>
+                <li>Study table & chair</li>
+                <li>Wardrobe & storage</li>
+                <li>Meals included</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                style="width: 100%; margin-top: 1rem"
+                >Book Now</a
+              >
+            </div>
+            <div class="room-card">
+              <h3>Double Sharing</h3>
+              <div class="room-price">₹9,000 <span>per month</span></div>
+              <ul class="rules-list">
+                <li>Attached bathroom</li>
+                <li>Study table & chair</li>
+                <li>Wardrobe & storage</li>
+                <li>Meals included</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                style="width: 100%; margin-top: 1rem"
+                >Book Now</a
+              >
+            </div>
+            <div class="room-card">
+              <h3>Triple Sharing</h3>
+              <div class="room-price">₹7,500 <span>per month</span></div>
+              <ul class="rules-list">
+                <li>Common bathroom (2:1 ratio)</li>
+                <li>Study table & chair</li>
+                <li>Wardrobe & storage</li>
+                <li>Meals included</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                style="width: 100%; margin-top: 1rem"
+                >Book Now</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Photo Gallery</h2>
+          <div class="photo-gallery">
+            <div
+              class="gallery-img"
+              onclick="openModal('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Room"
+              />
+            </div>
+            <div
+              class="gallery-img"
+              onclick="openModal('https://images.unsplash.com/photo-1615529162924-f8605388463a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1615529162924-f8605388463a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Common Area"
+              />
+            </div>
+            <div
+              class="gallery-img"
+              onclick="openModal('https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80')"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+                alt="Kitchen"
+              />
+            </div>
+            <div
+              class="gallery-img"
+              onclick="openModal('https://images.unsplash.com/photo-1556911220-ef412aeaedc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1556911220-ef412aeaedc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                alt="Bathroom"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Location</h2>
+          <div
+            class="map-container"
+            id="detail-map"
+            style="height: 400px; border-radius: 10px; overflow: hidden"
+          >
+            <!-- Map will be loaded here -->
+          </div>
+          <div class="property-location" style="margin-top: 1rem">
+            <i class="fas fa-map-marker-alt"></i>
+            <span id="detail-full-address"
+              >123 Green Avenue, Tech Park Road, Bangalore - 560001</span
+            >
+          </div>
+          <div class="property-location">
+            <i class="fas fa-subway"></i>
+            <span>200m from Tech Hub Metro Station</span>
+          </div>
+          <div class="property-location">
+            <i class="fas fa-university"></i>
+            <span>1.5km from Infosys Campus</span>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Contact for Booking</h2>
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="card">
+                <h3>Contact Information</h3>
+                <div class="contact-item">
+                  <i class="fas fa-phone"></i>
+                  <div>
+                    <h4>Phone</h4>
+                    <p>+91 98765 43210</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fab fa-whatsapp"></i>
+                  <div>
+                    <h4>WhatsApp</h4>
+                    <p>+91 98765 43210</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h4>Email</h4>
+                    <p>info@urbannestpg.com</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h4>Address</h4>
+                    <p id="detail-contact-address">
+                      123 Green Avenue, Tech Park Road, Bangalore - 560001
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Book a Visit or Inquiry</h3>
+              <form id="bookingForm">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="interest">Interested In</label>
+                  <select id="interest" class="form-control" required>
+                    <option value="">Select Room Type</option>
+                    <option value="single">Single Occupancy</option>
+                    <option value="double">Double Sharing</option>
+                    <option value="triple">Triple Sharing</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    class="form-control"
+                    rows="4"
+                    placeholder="Any specific requirements or questions..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-secondary">
+                  Submit Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">Urban<span>Nest</span> PG</div>
+            <p>
+              Providing premium, safe and comfortable accommodation for students
+              and working professionals since 2015.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#properties">Our Properties</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3>Room Types</h3>
+            <ul>
+              <li><a href="#pricing">Single Occupancy</a></li>
+              <li><a href="#pricing">Double Sharing</a></li>
+              <li><a href="#pricing">Triple Sharing</a></li>
+              <li><a href="#pricing">Family Units</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3>Contact Us</h3>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> Head Office: 123 Green
+                Avenue, Bangalore
+              </li>
+              <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+              <li><i class="fas fa-envelope"></i> info@urbannestpg.com</li>
+              <li><i class="fas fa-clock"></i> 9:00 AM - 7:00 PM, Mon-Sat</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>
+            &copy; 2025 Ranjeet Yadav. All Rights Reserved. | Designed with
+            <i class="fas fa-heart" style="color: #f97316"></i>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img class="modal-content" id="modalImg" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
